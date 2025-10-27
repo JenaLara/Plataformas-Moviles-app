@@ -1,0 +1,7 @@
+{
+  "name": "ProyectoPM",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
